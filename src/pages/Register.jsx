@@ -108,13 +108,14 @@ export default function Register() {
           
           {/* Mobile Header */}
           <div className="lg:hidden flex items-center gap-2 mb-8">
+            <Link to="/" className="flex items-center gap-2 mb-16">
             <div className="w-8 h-8 bg-[#09090B] rounded-md flex items-center justify-center text-white font-bold text-lg">Q</div>
             <span className="text-[#09090B] font-bold tracking-tight">QuickInvoice</span>
+            </Link>
           </div>
 
           <div className="mb-8">
             <h1 className="text-2xl sm:text-3xl font-extrabold text-[#09090B] tracking-tight mb-2">Create account</h1>
-            <p className="text-sm text-slate-500 font-medium">Start your 14-day premium trial. No credit card required.</p>
           </div>
 
           <AnimatePresence mode="wait">
